@@ -19,9 +19,7 @@ a {
     color: inherit;
 }
 
-
-/* Navbar */
-
+/* ===== Navbar ===== */
 .navbar {
     height: 72px;
     padding: 0 7%;
@@ -29,11 +27,6 @@ a {
     align-items: center;
     justify-content: space-between;
     background-color: white;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
 }
 
 .logo-icon {
@@ -65,26 +58,19 @@ a {
     font-weight: bold;
 }
 
+.register-nav:hover {
+    background-color: #1a4bc7;
+}
 
-/* Hero Section */
-
+/* ===== Hero ===== */
 .hero {
     min-height: 650px;
-
-    background:
-        linear-gradient(
-            rgba(0, 5, 10, 0.60),
-            rgba(0, 5, 10, 0.72)
-        ),
-        url("./images/banner.jpg");
-
+    background: linear-gradient(rgba(0, 5, 10, 0.60), rgba(0, 5, 10, 0.72)), url("./images/banner.jpg");
     background-size: cover;
     background-position: center;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
     color: white;
 }
@@ -123,9 +109,11 @@ a {
     font-weight: bold;
 }
 
+.hero-button:hover {
+    background-color: #1a4bc7;
+}
 
-/* Speakers Section */
-
+/* ===== Speakers ===== */
 .speakers {
     width: 86%;
     max-width: 1100px;
@@ -140,10 +128,8 @@ a {
 
 .speaker-grid {
     margin-top: 50px;
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-
     gap: 25px;
 }
 
@@ -183,9 +169,7 @@ a {
     font-size: 12px;
 }
 
-
-/* Pricing Section */
-
+/* ===== Pricing ===== */
 .pricing {
     width: 86%;
     max-width: 1100px;
@@ -210,24 +194,18 @@ a {
 .pricing-grid {
     width: 88%;
     margin: 42px auto 0;
-
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
     gap: 20px;
 }
 
 .price-card {
     min-height: 365px;
-
     padding: 28px;
-
     display: flex;
     flex-direction: column;
-
     border: 1px solid #d9dee5;
     border-radius: 8px;
-
     background-color: #f8f9fb;
 }
 
@@ -256,7 +234,6 @@ a {
 .price-card ul {
     padding-left: 16px;
     margin-bottom: 24px;
-
     color: #344050;
     font-size: 11px;
     line-height: 2.15;
@@ -268,23 +245,21 @@ a {
 
 .price-button {
     width: 100%;
-
     margin-top: auto;
-
     padding: 11px;
-
     border: 1px solid #245be0;
     border-radius: 5px;
-
     color: #245be0;
-
     text-align: center;
     font-size: 11px;
     font-weight: bold;
 }
 
-
-/* Pro Card */
+.price-button:hover {
+    background-color: #245be0;
+    color: white;
+    transition: all 0.3s ease;
+}
 
 .pro-card {
     background-color: #0d1b2a;
@@ -311,6 +286,11 @@ a {
 .pro-button {
     background-color: #245be0;
     color: white;
+    border-color: #245be0;
+}
+
+.pro-button:hover {
+    background-color: #1a4bc7;
 }
 
 .contact-button {
@@ -318,11 +298,12 @@ a {
     color: #0d1b2a;
 }
 
+.contact-button:hover {
+    background-color: #0d1b2a;
+    color: white;
+}
 
-
-
-/* AI Challenge Section */
-
+/* ===== Code Lab ===== */
 .code-lab {
     padding: 95px 7%;
     background-color: #eef2ff;
@@ -331,9 +312,7 @@ a {
 .code-lab-content {
     width: 100%;
     max-width: 1050px;
-
     margin: auto;
-
     text-align: center;
 }
 
@@ -351,36 +330,26 @@ a {
 
 .lab-description {
     max-width: 720px;
-
     margin: 20px auto 0;
-
     color: #586575;
-
     font-size: 15px;
     line-height: 1.7;
 }
 
 .lab-grid {
     margin-top: 45px;
-
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
     gap: 22px;
-
     text-align: left;
 }
 
 .lab-card {
     position: relative;
-
     padding: 30px;
-
     background-color: white;
-
     border: 1px solid #dce3f2;
     border-radius: 10px;
-
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -392,21 +361,20 @@ a {
 .lab-icon {
     width: 44px;
     height: 44px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background-color: #245be0;
     color: white;
     border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .lab-step {
     position: absolute;
     top: 28px;
     right: 30px;
-
     color: #c3d0f0;
     font-size: 25px;
     font-weight: bold;
@@ -425,24 +393,20 @@ a {
 
 .lab-button {
     display: inline-block;
-
     margin-top: 40px;
-
     padding: 15px 30px;
-
     background-color: #245be0;
     color: white;
-
     border-radius: 6px;
-
     font-size: 13px;
     font-weight: bold;
 }
 
+.lab-button:hover {
+    background-color: #1a4bc7;
+}
 
-
-/* Footer */
-
+/* ===== Footer ===== */
 .footer {
     padding: 45px 7% 30px;
     background-color: #0d1b2a;
@@ -455,27 +419,20 @@ a {
     align-items: center;
 }
 
-
-
 .social-links {
     display: flex;
-    gap: 24px;
+    gap: 30px;
+    align-items: center;
 }
 
-.social-links a {
-    display: flex;
-    align-items: center;
-    gap: 7px;
+.social-link {
     color: #d5dce5;
     font-size: 13px;
+    transition: all 0.3s ease;
 }
 
-.social-links a:hover {
+.social-link:hover {
     color: #ffffff;
-}
-
-.social-links svg {
-    flex-shrink: 0;
 }
 
 .footer hr {
@@ -489,11 +446,8 @@ a {
     font-size: 12px;
 }
 
-
-/* Responsive Design */
-
+/* ===== Responsive ===== */
 @media (max-width: 800px) {
-
     .navbar {
         height: auto;
         padding: 16px 5%;
@@ -504,11 +458,8 @@ a {
     .nav-menu {
         order: 3;
         width: 100%;
-
         justify-content: center;
-
         gap: 16px;
-
         flex-wrap: wrap;
     }
 
@@ -546,11 +497,20 @@ a {
     .code-lab h2 {
         font-size: 34px;
     }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
 }
 
-
 @media (max-width: 480px) {
-
     .register-nav {
         padding: 10px 15px;
     }
@@ -572,11 +532,4 @@ a {
     .speaker-card img {
         height: 220px;
     }
-
-    .footer-top {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 25px;
-    }
-
 }
