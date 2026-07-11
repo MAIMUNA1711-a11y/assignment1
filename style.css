@@ -9,9 +9,11 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     color: #0d1b2a;
-    background-color: white;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 a {
@@ -26,7 +28,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: white;
+    background-color: #ffffff;
 }
 
 .logo-icon {
@@ -37,12 +39,15 @@ a {
 
 .nav-menu {
     display: flex;
-    gap: 30px;
+    gap: 32px;
 }
 
 .nav-menu a {
     color: #343a40;
-    font-size: 13px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    transition: color 0.2s ease;
 }
 
 .nav-menu a:hover {
@@ -51,11 +56,13 @@ a {
 
 .register-nav {
     background-color: #245be0;
-    color: white;
-    padding: 13px 28px;
-    border-radius: 7px;
-    font-size: 13px;
-    font-weight: bold;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: background-color 0.2s ease;
 }
 
 .register-nav:hover {
@@ -72,7 +79,7 @@ a {
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: white;
+    color: #ffffff;
 }
 
 .hero-content {
@@ -81,32 +88,39 @@ a {
 }
 
 .hero h1 {
-    font-size: 60px;
-    margin-bottom: 22px;
-    letter-spacing: -2px;
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 20px;
 }
 
 .hero h1 em {
-    font-weight: bold;
+    font-weight: 800;
+    font-style: normal;
 }
 
 .hero p {
-    max-width: 690px;
-    margin: auto;
+    max-width: 640px;
+    margin: 0 auto;
     color: #e1e4e8;
-    font-size: 17px;
-    line-height: 1.4;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: -0.01em;
 }
 
 .hero-button {
     display: inline-block;
-    margin-top: 230px;
+    margin-top: 240px;
     background-color: #245be0;
-    color: white;
-    padding: 20px 52px;
-    border-radius: 7px;
+    color: #ffffff;
+    padding: 18px 52px;
+    border-radius: 8px;
     font-size: 17px;
-    font-weight: bold;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: background-color 0.2s ease;
 }
 
 .hero-button:hover {
@@ -117,63 +131,76 @@ a {
 .speakers {
     width: 86%;
     max-width: 1100px;
-    margin: auto;
-    padding: 70px 0 125px;
+    margin: 0 auto;
+    padding: 80px 0 120px;
 }
 
 .speakers h2 {
     text-align: center;
-    font-size: 43px;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0d1b2a;
 }
 
 .speaker-grid {
-    margin-top: 50px;
+    margin-top: 52px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    gap: 24px;
 }
 
 .speaker-card {
-    border: 1px solid #d9dee5;
-    border-radius: 8px;
+    border: 1px solid #e9ecf0;
+    border-radius: 12px;
     overflow: hidden;
-    background-color: white;
+    background-color: #ffffff;
+    transition: box-shadow 0.3s ease;
+}
+
+.speaker-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
 .speaker-card img {
     width: 100%;
-    height: 265px;
+    height: 260px;
     object-fit: cover;
     object-position: top;
     display: block;
 }
 
 .speaker-info {
-    padding: 20px 20px 24px;
+    padding: 20px 24px 24px;
 }
 
 .speaker-info span {
     color: #245be0;
-    font-size: 10px;
-    font-weight: bold;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
 }
 
 .speaker-info h3 {
-    margin-top: 12px;
-    margin-bottom: 8px;
-    font-size: 17px;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
 }
 
 .speaker-info p {
     color: #6c757d;
-    font-size: 12px;
+    font-size: 13px;
+    font-weight: 400;
 }
 
 /* ===== Pricing ===== */
 .pricing {
     width: 86%;
     max-width: 1100px;
-    margin: auto;
+    margin: 0 auto;
     padding-bottom: 120px;
 }
 
@@ -182,61 +209,69 @@ a {
 }
 
 .section-heading h2 {
-    font-size: 43px;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
 }
 
 .section-heading p {
     margin-top: 12px;
     color: #6c757d;
-    font-size: 13px;
+    font-size: 15px;
+    font-weight: 400;
 }
 
 .pricing-grid {
-    width: 88%;
-    margin: 42px auto 0;
+    width: 90%;
+    margin: 44px auto 0;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
 .price-card {
-    min-height: 365px;
-    padding: 28px;
+    min-height: 380px;
+    padding: 32px 28px;
     display: flex;
     flex-direction: column;
-    border: 1px solid #d9dee5;
-    border-radius: 8px;
+    border: 1px solid #e9ecf0;
+    border-radius: 12px;
     background-color: #f8f9fb;
 }
 
 .plan-name {
     color: #6c757d;
-    font-size: 10px;
-    font-weight: bold;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
 }
 
 .price-card h3 {
     margin-top: 8px;
-    font-size: 36px;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
 }
 
 .price-text {
     color: #7c8793;
-    font-size: 10px;
+    font-size: 11px;
+    font-weight: 400;
 }
 
 .price-card hr {
-    margin: 21px 0;
+    margin: 20px 0;
     border: none;
-    border-top: 1px solid #dce1e7;
+    border-top: 1px solid #e9ecf0;
 }
 
 .price-card ul {
-    padding-left: 16px;
+    padding-left: 18px;
     margin-bottom: 24px;
     color: #344050;
-    font-size: 11px;
-    line-height: 2.15;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 2.2;
 }
 
 .price-card li::marker {
@@ -246,24 +281,24 @@ a {
 .price-button {
     width: 100%;
     margin-top: auto;
-    padding: 11px;
+    padding: 12px;
     border: 1px solid #245be0;
-    border-radius: 5px;
+    border-radius: 8px;
     color: #245be0;
     text-align: center;
-    font-size: 11px;
-    font-weight: bold;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
 }
 
 .price-button:hover {
     background-color: #245be0;
-    color: white;
-    transition: all 0.3s ease;
+    color: #ffffff;
 }
 
 .pro-card {
     background-color: #0d1b2a;
-    color: white;
+    color: #ffffff;
     border-color: #0d1b2a;
 }
 
@@ -285,7 +320,7 @@ a {
 
 .pro-button {
     background-color: #245be0;
-    color: white;
+    color: #ffffff;
     border-color: #245be0;
 }
 
@@ -300,106 +335,105 @@ a {
 
 .contact-button:hover {
     background-color: #0d1b2a;
-    color: white;
+    color: #ffffff;
 }
 
 /* ===== Code Lab ===== */
 .code-lab {
-    padding: 95px 7%;
+    padding: 100px 7%;
     background-color: #eef2ff;
 }
 
 .code-lab-content {
     width: 100%;
     max-width: 1050px;
-    margin: auto;
+    margin: 0 auto;
     text-align: center;
 }
 
 .section-label {
     color: #245be0;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 
 .code-lab h2 {
-    margin-top: 15px;
-    font-size: 43px;
+    margin-top: 16px;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
 }
 
 .lab-description {
-    max-width: 720px;
-    margin: 20px auto 0;
-    color: #586575;
-    font-size: 15px;
+    max-width: 700px;
+    margin: 18px auto 0;
+    color: #4a5a6a;
+    font-size: 16px;
+    font-weight: 400;
     line-height: 1.7;
 }
 
 .lab-grid {
-    margin-top: 45px;
+    margin-top: 48px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    gap: 24px;
     text-align: left;
 }
 
 .lab-card {
     position: relative;
-    padding: 30px;
-    background-color: white;
+    padding: 32px 28px;
+    background-color: #ffffff;
     border: 1px solid #dce3f2;
-    border-radius: 10px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .lab-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(36, 91, 224, 0.1);
+    box-shadow: 0 12px 32px rgba(36, 91, 224, 0.08);
 }
 
 .lab-icon {
-    width: 44px;
-    height: 44px;
+    width: 48px;
+    height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #245be0;
-    color: white;
+    color: #ffffff;
     border-radius: 10px;
-    font-size: 18px;
-    font-weight: bold;
-}
-
-.lab-step {
-    position: absolute;
-    top: 28px;
-    right: 30px;
-    color: #c3d0f0;
-    font-size: 25px;
-    font-weight: bold;
+    font-size: 20px;
+    font-weight: 700;
 }
 
 .lab-card h3 {
-    margin: 18px 0 12px;
+    margin: 18px 0 10px;
     font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
 }
 
 .lab-card p {
-    color: #697687;
-    font-size: 13px;
+    color: #5a6a7a;
+    font-size: 14px;
+    font-weight: 400;
     line-height: 1.6;
 }
 
 .lab-button {
     display: inline-block;
-    margin-top: 40px;
-    padding: 15px 30px;
+    margin-top: 44px;
+    padding: 16px 36px;
     background-color: #245be0;
-    color: white;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: bold;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
 }
 
 .lab-button:hover {
@@ -408,9 +442,9 @@ a {
 
 /* ===== Footer ===== */
 .footer {
-    padding: 45px 7% 30px;
+    padding: 48px 7% 32px;
     background-color: #0d1b2a;
-    color: white;
+    color: #ffffff;
 }
 
 .footer-top {
@@ -421,29 +455,40 @@ a {
 
 .social-links {
     display: flex;
-    gap: 30px;
+    gap: 32px;
     align-items: center;
 }
 
 .social-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     color: #d5dce5;
-    font-size: 13px;
-    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 400;
+    transition: color 0.2s ease;
 }
 
 .social-link:hover {
     color: #ffffff;
 }
 
+.social-link svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
 .footer hr {
-    margin: 32px 0 22px;
+    margin: 32px 0 24px;
     border: none;
     border-top: 1px solid #314050;
 }
 
 .copyright {
     color: #9ca8b5;
-    font-size: 12px;
+    font-size: 13px;
+    font-weight: 400;
 }
 
 /* ===== Responsive ===== */
@@ -459,12 +504,12 @@ a {
         order: 3;
         width: 100%;
         justify-content: center;
-        gap: 16px;
+        gap: 18px;
         flex-wrap: wrap;
     }
 
     .hero {
-        min-height: 580px;
+        min-height: 560px;
     }
 
     .hero h1 {
@@ -472,11 +517,13 @@ a {
     }
 
     .hero p {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     .hero-button {
-        margin-top: 170px;
+        margin-top: 160px;
+        padding: 16px 40px;
+        font-size: 16px;
     }
 
     .speaker-grid {
@@ -506,30 +553,57 @@ a {
 
     .social-links {
         flex-wrap: wrap;
-        gap: 15px;
+        gap: 20px;
     }
 }
 
 @media (max-width: 480px) {
     .register-nav {
-        padding: 10px 15px;
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    .nav-menu a {
+        font-size: 13px;
     }
 
     .hero h1 {
-        font-size: 35px;
+        font-size: 32px;
     }
 
     .hero-button {
-        margin-top: 130px;
-        padding: 16px 35px;
+        margin-top: 120px;
+        padding: 14px 32px;
+        font-size: 15px;
     }
 
     .speakers,
     .pricing {
-        width: 90%;
+        width: 92%;
     }
 
     .speaker-card img {
-        height: 220px;
+        height: 200px;
+    }
+
+    .price-card {
+        padding: 24px 20px;
+    }
+
+    .price-card h3 {
+        font-size: 34px;
+    }
+
+    .social-links {
+        gap: 16px;
+    }
+
+    .social-link {
+        font-size: 13px;
+    }
+
+    .social-link svg {
+        width: 16px;
+        height: 16px;
     }
 }
