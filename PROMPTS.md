@@ -1,8 +1,8 @@
-I'm building a DevConf 2026 landing page in plain HTML/CSS (no JS,
-no frameworks). I need a new section to replace a placeholder,
-themed around a hackathon/coding challenge event. Suggest a unique
-section idea relevant to a developer conference, and give me the
-HTML structure and CSS matching my existing design system: primary
-color #245be0, dark navy #0d1b2a, Arial font, card-based layout
-with border-radius 8-10px, matching my existing pricing/speaker
-card style.
+I'm creating a DevConf 2026 landing page using only HTML and CSS (no JavaScript or frameworks). I want to replace an empty placeholder section with a fresh developer-focused feature. Design a unique "Code Sprint Challenge" section that highlights a live coding competition or hackathon experience during the conference.
+
+Please provide semantic HTML and CSS that matches my current design:
+- Primary color: #245be0
+- Dark background: #0d1b2a
+- Font: Arial
+- Card-based layout with rounded corners (8-10px)
+- Clean, modern, and responsive design consistent with my speaker and pricing cards.
