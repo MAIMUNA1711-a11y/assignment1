@@ -1,0 +1,582 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0d1b2a;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* Navbar */
+
+.navbar {
+    height: 72px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    height: 36px;
+    width: auto;
+    display: block;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: #343a40;
+    font-size: 13px;
+}
+
+.nav-menu a:hover {
+    color: #245be0;
+}
+
+.register-nav {
+    background-color: #245be0;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            rgba(0, 5, 10, 0.60),
+            rgba(0, 5, 10, 0.72)
+        ),
+        url("./images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    width: 760px;
+    max-width: 90%;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 22px;
+    letter-spacing: -2px;
+}
+
+.hero h1 em {
+    font-weight: bold;
+}
+
+.hero p {
+    max-width: 690px;
+    margin: auto;
+    color: #e1e4e8;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 230px;
+    background-color: #245be0;
+    color: white;
+    padding: 20px 52px;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* Speakers Section */
+
+.speakers {
+    width: 86%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 0 125px;
+}
+
+.speakers h2 {
+    text-align: center;
+    font-size: 43px;
+}
+
+.speaker-grid {
+    margin-top: 50px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+}
+
+.speaker-card {
+    border: 1px solid #d9dee5;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.speaker-card img {
+    width: 100%;
+    height: 265px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.speaker-info {
+    padding: 20px 20px 24px;
+}
+
+.speaker-info span {
+    color: #245be0;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.speaker-info h3 {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.speaker-info p {
+    color: #6c757d;
+    font-size: 12px;
+}
+
+
+/* Pricing Section */
+
+.pricing {
+    width: 86%;
+    max-width: 1100px;
+    margin: auto;
+    padding-bottom: 120px;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 43px;
+}
+
+.section-heading p {
+    margin-top: 12px;
+    color: #6c757d;
+    font-size: 13px;
+}
+
+.pricing-grid {
+    width: 88%;
+    margin: 42px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.price-card {
+    min-height: 365px;
+
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid #d9dee5;
+    border-radius: 8px;
+
+    background-color: #f8f9fb;
+}
+
+.plan-name {
+    color: #6c757d;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.price-card h3 {
+    margin-top: 8px;
+    font-size: 36px;
+}
+
+.price-text {
+    color: #7c8793;
+    font-size: 10px;
+}
+
+.price-card hr {
+    margin: 21px 0;
+    border: none;
+    border-top: 1px solid #dce1e7;
+}
+
+.price-card ul {
+    padding-left: 16px;
+    margin-bottom: 24px;
+
+    color: #344050;
+    font-size: 11px;
+    line-height: 2.15;
+}
+
+.price-card li::marker {
+    color: #245be0;
+}
+
+.price-button {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 11px;
+
+    border: 1px solid #245be0;
+    border-radius: 5px;
+
+    color: #245be0;
+
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* Pro Card */
+
+.pro-card {
+    background-color: #0d1b2a;
+    color: white;
+    border-color: #0d1b2a;
+}
+
+.pro-card .plan-name {
+    color: #c9d2dc;
+}
+
+.pro-card .price-text {
+    color: #c9d2dc;
+}
+
+.pro-card ul {
+    color: #c9d2dc;
+}
+
+.pro-card hr {
+    border-color: #263646;
+}
+
+.pro-button {
+    background-color: #245be0;
+    color: white;
+}
+
+.contact-button {
+    border-color: #0d1b2a;
+    color: #0d1b2a;
+}
+
+
+
+
+/* AI Challenge Section */
+
+.code-lab {
+    padding: 95px 7%;
+    background-color: #eef2ff;
+}
+
+.code-lab-content {
+    width: 100%;
+    max-width: 1050px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+.section-label {
+    color: #245be0;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.code-lab h2 {
+    margin-top: 15px;
+    font-size: 43px;
+}
+
+.lab-description {
+    max-width: 720px;
+
+    margin: 20px auto 0;
+
+    color: #586575;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.lab-grid {
+    margin-top: 45px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+    text-align: left;
+}
+
+.lab-card {
+    position: relative;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border: 1px solid #dce3f2;
+    border-radius: 10px;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lab-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(36, 91, 224, 0.1);
+}
+
+.lab-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #245be0;
+    color: white;
+    border-radius: 10px;
+}
+
+.lab-step {
+    position: absolute;
+    top: 28px;
+    right: 30px;
+
+    color: #c3d0f0;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.lab-card h3 {
+    margin: 18px 0 12px;
+    font-size: 19px;
+}
+
+.lab-card p {
+    color: #697687;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.lab-button {
+    display: inline-block;
+
+    margin-top: 40px;
+
+    padding: 15px 30px;
+
+    background-color: #245be0;
+    color: white;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+
+/* Footer */
+
+.footer {
+    padding: 45px 7% 30px;
+    background-color: #0d1b2a;
+    color: white;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.social-links {
+    display: flex;
+    gap: 24px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #d5dce5;
+    font-size: 13px;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+}
+
+.social-links svg {
+    flex-shrink: 0;
+}
+
+.footer hr {
+    margin: 32px 0 22px;
+    border: none;
+    border-top: 1px solid #314050;
+}
+
+.copyright {
+    color: #9ca8b5;
+    font-size: 12px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        height: auto;
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+
+        justify-content: center;
+
+        gap: 16px;
+
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        min-height: 580px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-button {
+        margin-top: 170px;
+    }
+
+    .speaker-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .speakers h2,
+    .section-heading h2,
+    .code-lab h2 {
+        font-size: 34px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .register-nav {
+        padding: 10px 15px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-button {
+        margin-top: 130px;
+        padding: 16px 35px;
+    }
+
+    .speakers,
+    .pricing {
+        width: 90%;
+    }
+
+    .speaker-card img {
+        height: 220px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+}
